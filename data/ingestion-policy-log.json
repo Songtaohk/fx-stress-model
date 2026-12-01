@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T09:18:19.034Z",
-  "lastUpdatedDate": "2026-11-30",
+  "generatedAt": "2026-12-01T16:54:05.005Z",
+  "lastUpdatedDate": "2026-12-01",
   "policyVersion": "2026-05-26.2",
   "policy": {
     "archivedYears": "A value at or before each metric/economy archived cutoff is treated as historical and is not rewritten by automatic refresh scripts, except years explicitly tracked as provisional.",
@@ -1993,10 +1993,10 @@
       "metric": "nominal10yYield",
       "economy": "eu",
       "year": "2026",
-      "value": 3.552,
+      "value": 3.5937,
       "status": "rolling-current-year",
-      "observations": 10,
-      "latestObservation": "2026-10-01",
+      "observations": 11,
+      "latestObservation": "2026-11-01",
       "source": "ECB Data Portal / Euro Area 10 Years Government Benchmark Bond - Yield (FM.M.U2.EUR.4F.BB.U2_10Y.YLD)"
     },
     {
@@ -2043,10 +2043,10 @@
       "metric": "nominal10yYield",
       "economy": "us",
       "year": "2026",
-      "value": 4.5818,
+      "value": 4.59,
       "status": "rolling-current-year",
       "observations": 11,
-      "latestObservation": "2026-11-25",
+      "latestObservation": "2026-11-27",
       "source": "FRED / U.S. Treasury 10Y daily yield, month-end sampled (DGS10)"
     }
   ]
