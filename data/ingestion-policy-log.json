@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T16:54:05.005Z",
-  "lastUpdatedDate": "2026-12-01",
+  "generatedAt": "2026-12-02T22:16:23.562Z",
+  "lastUpdatedDate": "2026-12-02",
   "policyVersion": "2026-05-26.2",
   "policy": {
     "archivedYears": "A value at or before each metric/economy archived cutoff is treated as historical and is not rewritten by automatic refresh scripts, except years explicitly tracked as provisional.",
@@ -2043,10 +2043,10 @@
       "metric": "nominal10yYield",
       "economy": "us",
       "year": "2026",
-      "value": 4.59,
+      "value": 4.6283,
       "status": "rolling-current-year",
-      "observations": 11,
-      "latestObservation": "2026-11-27",
+      "observations": 12,
+      "latestObservation": "2026-12-01",
       "source": "FRED / U.S. Treasury 10Y daily yield, month-end sampled (DGS10)"
     }
   ]
