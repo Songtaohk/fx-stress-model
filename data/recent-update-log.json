@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T12:13:30.271Z",
-  "lastUpdatedDate": "2026-12-09",
+  "generatedAt": "2026-12-10T14:59:28.087Z",
+  "lastUpdatedDate": "2026-12-10",
   "policyVersion": "2026-05-26.2",
   "policy": {
     "archivedYears": "A value at or before each metric/economy archived cutoff is treated as historical and is not rewritten by automatic refresh scripts, except years explicitly tracked as provisional.",
@@ -1983,10 +1983,10 @@
       "metric": "cpiInflation",
       "economy": "us",
       "year": "2026",
-      "value": 3.3497,
+      "value": 3.3824,
       "status": "rolling-current-year",
-      "observations": 9,
-      "latestObservation": "2026-09-01",
+      "observations": 10,
+      "latestObservation": "2026-11-01",
       "source": "FRED / BLS headline CPI index, NSA (CPIAUCNS)"
     },
     {
@@ -2046,7 +2046,7 @@
       "value": 4.6242,
       "status": "rolling-current-year",
       "observations": 12,
-      "latestObservation": "2026-12-07",
+      "latestObservation": "2026-12-08",
       "source": "FRED / U.S. Treasury 10Y daily yield, month-end sampled (DGS10)"
     }
   ]
