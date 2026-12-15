@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T15:06:16.389Z",
-  "lastUpdatedDate": "2026-12-14",
+  "generatedAt": "2026-12-15T19:56:39.073Z",
+  "lastUpdatedDate": "2026-12-15",
   "policyVersion": "2026-05-26.2",
   "archivedThroughYear": "2025",
   "autoRefreshYears": [
@@ -70,5 +70,162 @@
       "note": "EUR proxy before 1999 uses Deutsche Mark because DE/EA macro data before 1999 uses Germany proxy. Official fixed conversion: 1 EUR = 1.95583 DEM. Years after 2025 use FRED observed-rate annual/YTD averages until World Bank annual values are published."
     }
   },
-  "changes": []
+  "changes": [
+    {
+      "pair": "eurgbp",
+      "year": "2026",
+      "oldValue": 0.8586,
+      "newValue": 0.8582
+    },
+    {
+      "pair": "eurusd",
+      "year": "2026",
+      "oldValue": 1.1515,
+      "newValue": 1.1501
+    },
+    {
+      "pair": "eurcny",
+      "year": "2026",
+      "oldValue": 7.821,
+      "newValue": 7.8085
+    },
+    {
+      "pair": "eurjpy",
+      "year": "2026",
+      "oldValue": 182.5335,
+      "newValue": 182.3669
+    },
+    {
+      "pair": "eurtwd",
+      "year": "2026",
+      "oldValue": 36.7355,
+      "newValue": 36.7163
+    },
+    {
+      "pair": "eurkrw",
+      "year": "2026",
+      "oldValue": 1651.5109,
+      "newValue": 1646.5186
+    },
+    {
+      "pair": "eurinr",
+      "year": "2026",
+      "oldValue": 108.2619,
+      "newValue": 108.0919
+    },
+    {
+      "pair": "gbpusd",
+      "year": "2026",
+      "oldValue": 1.3411,
+      "newValue": 1.3402
+    },
+    {
+      "pair": "gbpcny",
+      "year": "2026",
+      "oldValue": 9.1086,
+      "newValue": 9.0991
+    },
+    {
+      "pair": "gbpjpy",
+      "year": "2026",
+      "oldValue": 212.5828,
+      "newValue": 212.5089
+    },
+    {
+      "pair": "gbptwd",
+      "year": "2026",
+      "oldValue": 42.7831,
+      "newValue": 42.7848
+    },
+    {
+      "pair": "gbpkrw",
+      "year": "2026",
+      "oldValue": 1923.3887,
+      "newValue": 1918.6587
+    },
+    {
+      "pair": "gbpinr",
+      "year": "2026",
+      "oldValue": 126.0844,
+      "newValue": 125.9575
+    },
+    {
+      "pair": "usdcny",
+      "year": "2026",
+      "oldValue": 6.7919,
+      "newValue": 6.7894
+    },
+    {
+      "pair": "usdjpy",
+      "year": "2026",
+      "oldValue": 158.5158,
+      "newValue": 158.5671
+    },
+    {
+      "pair": "usdtwd",
+      "year": "2026",
+      "oldValue": 31.9019,
+      "newValue": 31.9246
+    },
+    {
+      "pair": "usdkrw",
+      "year": "2026",
+      "oldValue": 1434.2058,
+      "newValue": 1431.6392
+    },
+    {
+      "pair": "usdinr",
+      "year": "2026",
+      "oldValue": 94.0169,
+      "newValue": 93.9853
+    },
+    {
+      "pair": "cnyjpy",
+      "year": "2026",
+      "oldValue": 23.3388,
+      "newValue": 23.355
+    },
+    {
+      "pair": "cnytwd",
+      "year": "2026",
+      "oldValue": 4.697,
+      "newValue": 4.7021
+    },
+    {
+      "pair": "cnykrw",
+      "year": "2026",
+      "oldValue": 211.1629,
+      "newValue": 210.8631
+    },
+    {
+      "pair": "cnyinr",
+      "year": "2026",
+      "oldValue": 13.8424,
+      "newValue": 13.8429
+    },
+    {
+      "pair": "jpykrw",
+      "year": "2026",
+      "oldValue": 9.0477,
+      "newValue": 9.0286
+    },
+    {
+      "pair": "jpyinr",
+      "year": "2026",
+      "oldValue": 0.5931,
+      "newValue": 0.5927
+    },
+    {
+      "pair": "twdkrw",
+      "year": "2026",
+      "oldValue": 44.9568,
+      "newValue": 44.8444
+    },
+    {
+      "pair": "twdinr",
+      "year": "2026",
+      "oldValue": 2.9471,
+      "newValue": 2.944
+    }
+  ]
 }
