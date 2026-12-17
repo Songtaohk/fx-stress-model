@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:01:54.199Z",
-  "lastUpdatedDate": "2026-12-16",
+  "generatedAt": "2026-12-17T06:48:45.569Z",
+  "lastUpdatedDate": "2026-12-17",
   "policyVersion": "2026-05-26.2",
   "policy": {
     "archivedYears": "A value at or before each metric/economy archived cutoff is treated as historical and is not rewritten by automatic refresh scripts, except years explicitly tracked as provisional.",
@@ -15,14 +15,7 @@
     "realPolicyRateZ": "Stored Z-score values are refreshed only for eligible years; archived Z-score snapshots are not automatically rewritten."
   },
   "changes": [],
-  "errors": [
-    {
-      "metric": "nominal10yYield",
-      "economy": "jp",
-      "source": "FRED / OECD long-term government bond yield (IRLTLT01JPM156N)",
-      "message": "IRLTLT01JPM156N: 502 Bad Gateway"
-    }
-  ],
+  "errors": [],
   "nextRefreshCandidates": {
     "caGdp": {
       "eu": "2025",
@@ -2028,6 +2021,16 @@
     },
     {
       "metric": "nominal10yYield",
+      "economy": "jp",
+      "year": "2026",
+      "value": 2.6095,
+      "status": "rolling-current-year",
+      "observations": 11,
+      "latestObservation": "2026-11-01",
+      "source": "FRED / OECD long-term government bond yield (IRLTLT01JPM156N)"
+    },
+    {
+      "metric": "nominal10yYield",
       "economy": "kr",
       "year": "2026",
       "value": 3.996,
@@ -2040,10 +2043,10 @@
       "metric": "nominal10yYield",
       "economy": "us",
       "year": "2026",
-      "value": 4.6117,
+      "value": 4.61,
       "status": "rolling-current-year",
       "observations": 12,
-      "latestObservation": "2026-12-14",
+      "latestObservation": "2026-12-15",
       "source": "FRED / U.S. Treasury 10Y daily yield, month-end sampled (DGS10)"
     }
   ]
